@@ -42,6 +42,10 @@ No NFC? Use **No NFC? Use a QR code** on either screen: each phone scans the oth
 
 Some group rules are still being decided. The details are in [group mechanics](https://github.com/MidnightWoulfe000-lab/-yap-messenger/blob/main/docs/GROUP_MECHANICS.md).
 
+## Becoming friends with someone in the group
+
+Tap **Add as friend** next to someone in the member list. They're asked first. See [Adding friends](Adding-friends#add-someone-from-a-group).
+
 ## Hiding your real name
 
 Turn on **Hide my real name in groups** and you get a different name in each group. Yap suggests a random friendly one, such as "Blue Fox", and you can type any name instead. Your real name isn't sent when you join.

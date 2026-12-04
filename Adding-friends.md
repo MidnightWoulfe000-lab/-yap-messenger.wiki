@@ -1,6 +1,6 @@
 # Adding friends
 
-You add a friend in person. Being in the same place is what keeps anyone else from slipping in between you and pretending to be your friend, so there's nothing to compare by hand afterwards.
+Usually you add a friend in person. Being in the same place is what keeps anyone else from slipping in between you and pretending to be your friend, so there's nothing to compare by hand afterwards. If you're already in a group together, you can also [add them from the group](#add-someone-from-a-group).
 
 ## Tap phones together
 
@@ -31,6 +31,19 @@ On a phone without NFC, Add a friend opens with the QR code straight away.
 - **Stuck on Linking up.** Tap **Stuck? Start again**. Your phone forgets the bad tap, gets a fresh code and lets you tap again. Do the same on the other phone if it's stuck too.
 
 More in [Troubleshooting](Troubleshooting).
+
+## Add someone from a group
+
+If you share a group with someone, you can become friends without meeting.
+
+1. Open the group's details and find them in the member list.
+2. Tap **Add as friend**. The line changes to **Friend request sent**.
+3. They're asked: **Ravi wants to be friends**, with the group it came through. They can tap **Accept**, **Ignore**, or **Not now** to decide later (the request then waits as **Accept friend request** next to your name in the member list).
+4. Once they accept, the phones finish setting up between themselves, through the group. You'll see **Becoming friends…** until it's done, then they appear in your chats.
+
+The request travels over the group's own encrypted connection, so other members can't read it. A request lasts 7 days. If it isn't finished by then, it says **Friend request didn't finish** and you can try again. An ignored request isn't shown again.
+
+A friend added this way is marked **Added through a group, not checked in person**. That's because you're trusting the group's record of who they are, not your own eyes. If you later tap phones with them, that check is done in person.
 
 ## Animations
 
