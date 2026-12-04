@@ -4,7 +4,7 @@
 
 ## Your name and photo
 
-The first time you open Yap, you choose a photo or a style and type your name. These stay on your phone. They are only sent to someone when you add them as a friend, so they know who you are.
+The first time you open Yap, you choose a photo or make an avatar (pick a face shape, skin tone, hair, glasses, headwear such as a hijab or turban, clothes and colour), and type your name. These stay on your phone. They are only sent to someone when you add them as a friend, so they know who you are. If you have no photo, friends see your avatar.
 
 You can change them later from **Settings**, where your profile sits at the top.
 
