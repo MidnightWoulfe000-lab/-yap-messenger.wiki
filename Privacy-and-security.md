@@ -7,7 +7,7 @@
 - **End-to-end encryption.** Only the two phones in a conversation, or the members of a group, can read a message. Phones that carry it on the way can't.
 - **Well-known cryptography.** Yap uses [libsignal](https://github.com/signalapp/libsignal), the open-source library family behind Signal, rather than home-made cryptography. It adds a post-quantum key, an extra layer meant to hold up against much more powerful future computers.
 - **Meeting in person.** Friends are added face to face, by tapping phones or scanning QR codes, so nobody can quietly put themselves in the middle.
-- **Changing labels.** Nearby, your phone uses a random label that keeps changing (see [Nearby messaging](Nearby-messaging)).
+- **Changing labels.** Nearby, your phone uses a random label that keeps changing, and messages between friends carry an address that changes every hour (see [Nearby messaging](Nearby-messaging)).
 - **Locked storage.** Keys and history are stored encrypted on the phone, and Android backup and transfer are switched off for Yap.
 - **App lock** with your fingerprint, face or phone PIN.
 - **Quiet notifications.** Message alerts hide the sender and text unless you turn them on.

@@ -19,6 +19,7 @@ flowchart LR
 ## Nothing sent to strangers is permanent or trackable
 
 - Your phone uses a random label with nearby phones. It changes every time nearby messaging starts and every 10 to 20 minutes after that.
+- Messages between friends carry an address that only the two of you can work out, and it changes every hour. Phones carrying them can't tell that two messages are going to the same person.
 - Your real identity key is only given to people you add as friends in person.
 
 This makes tracking harder, but it doesn't make you invisible. Someone scanning nearby can still see that a phone is running Yap.
