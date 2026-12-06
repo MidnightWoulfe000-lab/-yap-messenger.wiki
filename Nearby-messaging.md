@@ -32,7 +32,7 @@ Some phone makers stop background apps to save battery. If messages only arrive 
 
 ## What about the internet?
 
-For now Yap's messages travel between nearby phones only. An internet relay, a server that holds sealed messages it can't open, is in the code but set aside for now.
+When a friend isn't nearby, Yap also sends your message over the internet, with nothing to set up. It leaves the sealed message on three free public relays, always through Tor (built into Yap), so the relays never see your internet address and can't open the message. Your friend's Yap collects it when it's online. It's one switch, **Messages over the internet**, in Network & connections, on by default. Photos don't go over the internet yet, and while Yap is closed it checks about every 15 minutes.
 
 ## What's been tested
 
